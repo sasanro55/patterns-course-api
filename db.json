@@ -143,6 +143,12 @@
             "name": "lala",
             "category": "kids",
             "price": 9.0
+        },
+        {
+            "id": 24,
+            "name": "Test Product",
+            "category": "men",
+            "price": 25.5
         }
     ],
     "categories": [
